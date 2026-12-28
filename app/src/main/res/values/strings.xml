@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">e-commerce</string>
+    <string name="app_name">ShopEase</string>
 
     <string-array name="categories">
         <item>mobiles</item>
